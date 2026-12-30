@@ -23,4 +23,4 @@ IDA Pro, x64dbg, PEStudio, capa
 
 ## Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/diego-albertini-50a345294/) · [LeetCode](https://leetcode.com/guinchi)
+[LinkedIn](https://www.linkedin.com/in/diego-albertini-ruiz/) · [LeetCode](https://leetcode.com/guinchi)
