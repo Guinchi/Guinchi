@@ -1,26 +1,19 @@
 # Diego Albertini
 
-CS graduate (Dec 2026) focused on detection engineering and malware
-triage. I write static analysis tooling in C and C#, and publish PE
-triage writeups with YARA and Sigma detection artifacts.
+Computer science graduate (LSU, Dec 2026) with a cybersecurity concentration, focused on reverse engineering and malware triage.
 
-**Currently:** building [pe-triage](https://github.com/Guinchi/pe-triage),
-a bounds-checked PE parser in C11, and studying for Security+.
+**Currently:** building [pe-triage](https://github.com/Guinchi/pe-triage) in C and studying for Security+.
 
 ## Work
 
-- **[pe-triage](https://github.com/Guinchi/pe-triage)** — static triage
-  tool for Windows PE files. Bounds-checked parsing of untrusted input,
-  section entropy, import anomaly flags.
-- **Triage writeups** — sample analysis with rules. (link placeholder)
-
+- **[pe-triage](https://github.com/Guinchi/pe-triage)**: command-line static triage tool for Windows PE files, in progress.
+- **Triage writeups** — (link placeholder)
 ## Skills
 
-**Languages:** C, C#, Java, SQL, Python (scripting and tooling)
-**Analysis:** PE structure, static triage, YARA, Sigma, dnSpy/ILSpy,
-IDA Pro, x64dbg, PEStudio, capa
-**Environment:** FLARE-VM, REMnux, Splunk, Git, CMake, Linux
+- **Languages:** C, Java, assembly
+- **Analysis:** IDA Pro, x64dbg, dnSpy
+- **Environment:** Git, CMake, Linux (WSL), MySQL
 
 ## Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/diego-albertini-ruiz/) · [LeetCode](https://leetcode.com/guinchi)
+[LinkedIn](https://www.linkedin.com/in/diego-albertini-ruiz/)
